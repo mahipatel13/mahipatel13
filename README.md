@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am diploma graduate at 2024.<br>i am currentrly working on ai automation using n8n.<br>i want to collabrate with ai companys<br>looking for AI related envents, community<br>i have skill to model training with python. <br>
+i am diploma graduate in 2024.<br>i am currentrly working on ai automation using n8n.
 
 
 ## 🌐 Socials:
